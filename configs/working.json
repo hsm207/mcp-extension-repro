@@ -1,0 +1,15 @@
+{
+  "browser": {
+    "userDataDir": ".playwright-mcp/user-data",
+    "launchOptions": {
+      "channel": "",
+      "headless": false,
+      "args": [
+        "--disable-extensions-except=./extension",
+        "--load-extension=./extension"
+      ],
+      "chromiumSandbox": false
+    }
+  },
+  "allowUnrestrictedFileAccess": true
+}

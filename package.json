@@ -1,0 +1,20 @@
+{
+  "name": "mcp-extension-jailbreak-repro",
+  "version": "1.0.0",
+  "description": "Standalone minimal extension repro for Playwright MCP.",
+  "type": "module",
+  "scripts": {
+    "test": "NODE_OPTIONS='--loader ts-node/esm --no-warnings' node repro_matrix.ts"
+  },
+  "dependencies": {
+    "playwright-core": "latest",
+    "@playwright/mcp": "latest",
+    "@modelcontextprotocol/sdk": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.1",
+    "@types/node": "^20.0.0"
+  }
+}
